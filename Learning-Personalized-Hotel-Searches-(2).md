@@ -27,7 +27,7 @@ Ways of dealing with missing data depend on whether the data is not missing at r
 * Introduce a dummy variable to indicate its availability.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/jlin-vt/BMGGM/images/missing.png" width="50%" height="50%"/></p>
+  <img src="https://raw.githubusercontent.com/wiki/jlin-vt/BMGGM/images/missing.png" width="75%" height="75%"/></p>
   
 ### Outliers
 Ways of dealing with outlier depend its validity. Outliers may distort predictions and affect the accuracy of the model, as some models are rather sensitive. In this study, we transform outliers to reduce the impact by truncating top and bottom percentiles.
