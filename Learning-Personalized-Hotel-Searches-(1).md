@@ -33,7 +33,7 @@ Indeed, when we looked at information on price competitiveness from other online
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/jlin-vt/expedia2013/images/density2.png" width="50%" height="50%"/></p>
 
-One more example. Let's find out how the hotel review scores will affect users' booking decisions. Common sense tells us hotels with high review scores are more likely to be booked. As shown in the figure below, I found the effect that I expected to see. A slight drop booking rate for hotels with perfect review scores is understandable, as these type of hotels might be very expensive.
+One more example. Let's find out how the hotel review scores will affect users' booking decisions. Common sense tells us hotels with high review scores are more likely to be booked. As shown in the figure below, I found the effect that I expected to see. A slight drop booking rate for hotels with perfect review scores is understandable, as these types of hotels might be very expensive.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/jlin-vt/expedia2013/images/line1.png" width="50%" height="50%"/></p>
