@@ -1,5 +1,4 @@
 Ranking is everywhere: learning to rank is a fairly specialized area within statistics and information retrieval. This post describes an example of machine-learned hotel search engine.
-<!--more-->
 
 Expedia is the world’s largest online travel agency (OTA) and powers search results for millions of travel shoppers every day. In this competitive market matching users to hotel inventory is very important since users easily jump from website to website. As such, having the best ranking of hotels for specific users with the best integration of price competitiveness gives an OTA the best chance of winning the sale[1].
 
