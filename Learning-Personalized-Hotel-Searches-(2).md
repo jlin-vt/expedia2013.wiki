@@ -64,7 +64,7 @@ Compared to LR, GBDT is more efficient with the following advantages:
 * Faster training speed.
 * Robust to overfitting.
 
-GBDT is much faster because its complexity only relies on the number of decision trees and the depth of each tree. On the other hand, if we consider interaction effects, LR requires in <a href="https://www.codecogs.com/eqnedit.php?latex=O(n^2)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O(n^2)" title="O(n^2)" /></a>
+GBDT is much faster because its complexity only relies on the number of decision trees and the depth of each tree. On the other hand, if we consider interaction effects, LR requires in <a href="https://www.codecogs.com/eqnedit.php?latex=O(n^2)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O(n^2)" title="O(n^2)" /></a>.
 
 Some large companies are using the ideas of "GBDT + LR". Facebook published a work in 2014 to merge GBDT and LR for click-through rate (CTR) prediction where GBDT is used for feature transformation while the LR uses the transformed data for prediction[3]. Like LR, GBDT is proceeded easily by existing tools (e.g. LightGBM by Microsoft[4]).
 
