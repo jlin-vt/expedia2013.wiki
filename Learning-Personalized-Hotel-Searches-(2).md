@@ -1,7 +1,7 @@
 
 In this blog post, I outline the process that brought us to a machine learning algorithm for learning-to-rank (LeToR) problems.
 
-As we’ve described in our [previous post](https://github.com/jlin-vt/expedia2013/wiki/Learning-Personalized-Hotel-Searches-(1)), users' booking decisions for hotels online are influenced by multiple factors. Developing machine learning model that personalizes hotel search would potentially promote conversion rates for Expedia. In this work, we consider a point-wise LeToR algorithm that provides a list of hotels ranked by the highest likelihood of user purchase (alternatives include pairwise and listwise approaches[1]).
+As we’ve described in our [previous post](https://github.com/jlin-vt/expedia2013/wiki/Learning-Personalized-Hotel-Searches-(1)), users' booking decisions for hotels online are influenced by multiple factors. Developing a machine learning model that personalizes hotel search would potentially promote conversion rates for Expedia. In this work, we consider a point-wise LeToR algorithm that provides a list of hotels ranked by the highest likelihood of user purchase (alternatives include pairwise and listwise approaches[1]).
 
 ## Overview
 Our system has three parts:  data infrastructure, feature preprocessing and model ensembling.  The data infrastructure is simply based on [pandas](https://pandas.pydata.org/). In industry, however, data warehouse is usually very complex. A mature data pipeline includes data ingestion ([Kafka](https://kafka.apache.org/)), data storage ([HDFS](https://hortonworks.com/apache/hdfs/)), data processing ([Spark](https://spark.apache.org/)) and data querying ([Hive](https://hive.apache.org/))[9]. We mainly explore three models: logistic regression, gradient boosting decision tree, factorization machines. Finally, we use an ensemble technique by combining all different results on the validation set.
@@ -64,7 +64,7 @@ Compared to LR, GBDT is more efficient with the following advantages:
 * Faster training speed.
 * Robust to overfitting.
 
-GBDT is much faster because its complexity only relies on the number of decision trees and the depth of each tree. On the other hand, if we consider interaction effects, LR requires in <a href="https://www.codecogs.com/eqnedit.php?latex=O(n^2)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(O(n^2)" title="(O(n^2)" /></a>.
+GBDT is much faster because its complexity only relies on the number of decision trees and the depth of each tree. On the other hand, if we consider interaction effects, LR requires in <a href="https://www.codecogs.com/eqnedit.php?latex=O(n^2)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O(n^2)" title="O(n^2)" /></a>
 
 Some large companies are using the ideas of "GBDT + LR". Facebook published a work in 2014 to merge GBDT and LR for click-through rate (CTR) prediction where GBDT is used for feature transformation while the LR uses the transformed data for prediction[3]. Like LR, GBDT is proceeded easily by existing tools (e.g. LightGBM by Microsoft[4]).
 
