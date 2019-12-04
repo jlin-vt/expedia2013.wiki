@@ -5,7 +5,7 @@ Expedia is the world’s largest online travel agency (OTA) and powers search re
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/jlin-vt/expedia2013/images/expedia1.jpg" width="75%" height="75%"/></p>
 
-To this end, Expedia held a competition in [Kaggle](http://icdm2013.rutgers.edu/contest). This competition challenges data scientists to build a model that predicts which hotels a consumer behavior (click or/and book) and ranks hotels to maximize purchases.
+To this end, Expedia held a competition in [Kaggle](https://www.kaggle.com/c/expedia-personalized-sort). This competition challenges data scientists to build a model that predicts which hotels a consumer behavior (click or/and book) and ranks hotels to maximize purchases.
 
 To get around this particular machine-learned ranking problem, I'll show a couple of examples of exploratory data analysis (EDA) to gain insight into Expedia data as I walk through the rest of this post.
 
